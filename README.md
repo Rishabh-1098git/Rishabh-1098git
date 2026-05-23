@@ -49,7 +49,7 @@ type Rishabh struct {
 
 var Me = Rishabh{
     Languages: []string{
-        "Go", "TypeScript", "JavaScript", "Java",
+        "Go", "JavaScript", "Java",
     },
 
     Backend: []string{
@@ -58,7 +58,7 @@ var Me = Rishabh{
     },
 
     Frontend: []string{
-        "React", "Next.js", "Tailwind CSS",
+        "React", "Tailwind CSS",
     },
 
     Databases: []string{
@@ -66,7 +66,7 @@ var Me = Rishabh{
     },
 
     Infra: []string{
-        "Docker", "GitHub Actions", "Linux",
+        "Docker", "GitHub Actions",
         "CI/CD", "Observability", "Structured Logging",
     },
 
