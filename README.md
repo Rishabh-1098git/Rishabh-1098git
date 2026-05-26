@@ -8,7 +8,7 @@
 
 <p>
   <em>
-    Product Support Engineer at 
+    Engineer at 
     <a href="https://razorpay.com/">Razorpay</a>
     <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="25">
   </em>
