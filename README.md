@@ -18,23 +18,6 @@
 [![GitHub followers](https://img.shields.io/github/followers/Rishabh-1098git?label=Follow&style=social)](https://github.com/Rishabh-1098git)
 
 ---
-
-## About Me
-
-Backend engineer focused on building scalable systems, developer tooling, and AI-powered products.
-
-Currently exploring:
-- Distributed systems
-- Observability & logging systems
-- Queue-based architectures
-- Golang internals and backend design
-- AI tooling & workflow automation
-- Open-source infrastructure projects
-
-Recently started contributing to production-grade OSS projects like Grafana Loki and exploring large-scale Go codebases.
-
----
-
 ## Tech Stack
 
 ```go
@@ -77,16 +60,6 @@ var Me = Rishabh{
 ```
 
 ---
-
-## Current Focus
-
-- Building backend-heavy systems in Go
-- Contributing to open source
-- Learning system design through real infrastructure projects
-- Building AI-powered developer products
-
----
-
 ## Projects
 
 - AI Interview Platform
